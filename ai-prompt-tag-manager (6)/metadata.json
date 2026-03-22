@@ -1,0 +1,5 @@
+{
+  "name": "AI Prompt Tag Manager",
+  "description": "A tool to manage and build prompts using categorized artist and style tags for AI image generation.",
+  "requestFramePermissions": []
+}
